@@ -3,7 +3,7 @@
 
 To learn more about the project visit the [the official Impro-Visor Information page](http://www.cs.hmc.edu/~keller/jazz/improvisor)
 
-Release notes for this version may be found at the end.
+Release notes for this version may be found [here](https://github.com/Impro-Visor/Impro-Visor/wiki/Release-Notes)
 
 If you need help, please post to the [Yahoo! impro-visor user group](http://launch.groups.yahoo.com/group/impro-visor/):
 
