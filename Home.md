@@ -1,5 +1,5 @@
 ## Welcome to Impro-Visor (Improvisation Advisor) Version 8.1
-###from Prof. Bob Keller at Harvey Mudd College, May 24, 2016.
+### from Prof. Bob Keller at Harvey Mudd College, May 24, 2016.
 
 Release notes for this version may be found at the end.
 
@@ -7,8 +7,7 @@ If you need help, please post to the Yahoo! impro-visor user group:
 
     http://launch.groups.yahoo.com/group/impro-visor/
 
-From the group, you may also obtain The Imaginary Book which contains a
-large number of chords-only leadsheets, as well as other useful
+From the group, you may also obtain The Imaginary Book which contains a large number of chords-only leadsheets, as well as other useful
 resources.
 
 Impro-Visor is free and runs on any platform that supports Java 1.7 or
@@ -84,7 +83,7 @@ You can also use any external MIDI instrument, such as most digital pianos.
 
 
 You cannot start the application by clicking on individual leadsheet files.
-Instead these files must be opened from within Impro-Visor.
+Instead, these files must be opened from within Impro-Visor.
  
 
 I am pleased to acknowledge contributions from the following developers:
@@ -113,11 +112,11 @@ Claremont, CA 91711
 Please send issues to: keller@cs.hmc.edu
 
 ===============================================================================
+
 Release notes for Impro-Visor 8.1
 
 The newest feature is Active Improvisation, in which Impro-Visor will react
-to what the user plays on a MIDI instrument, such as a keyboard. Still 
-present is Passive Trading, which was formerly available. 
+to what the user plays on a MIDI instrument, such as a keyboard. Still present is Passive Trading, which was formerly available. 
 
 Now there are some new forms of passive improvisation:
 
@@ -144,8 +143,8 @@ There is now a range filter for midi input, so that, for example one could
 play the left-hand on a piano and have only the right-hand notes entered
 (assuming they are in the specified range).
 
-Starting note can be displayed in the roadmap if melody is present in the
-leadsheet. Also styles can be displayed on the roadmap (in case a tune
+Starting note can be displayed in the roadmap if a melody is present in the
+leadsheet. Also, styles can be displayed on the roadmap (in case a tune
 has multiple styles).
 
 Bugs fixed include:
@@ -160,11 +159,12 @@ interface. The functionality of removed widgets is available through other
 menus, such as the View menu.
 
 ===============================================================================
+
 Release notes for Impro-Visor 7.0
 
 There is a new grammar learning method based on relative pitches.
 
-There is new solo generation method based on transformations from a basic
+There is a new solo generation method based on transformations from a basic
 melody.
 
 Trading can now be done with any grammar, not just ones designated for trading.
@@ -172,7 +172,7 @@ Trading can now be done with any grammar, not just ones designated for trading.
 The former Solo Generator has been enhanced to become the Theme Weaver. There
 is still a bit of work to be done on it.
 
-There is a menu for quantize a melody to a specified number of sub-divisions
+There is a menu for quantizing a melody to a specified number of sub-divisions
 of a beat. This can be used to clean up melodies that are played by a human
 in real-time on a MIDI instrument.
 
@@ -184,6 +184,7 @@ included by reference rather than by literally copying them.
 The section sub-divider interface has been changed slightly.
 
 ===============================================================================
+
 Release notes for Impro-Visor 6.0
 
 Now the pitch of the note is displayed to the left of the arrow-head note
@@ -193,7 +194,7 @@ There is an alternate cursor in the shape of note head. The note head will
 have a line through it if the note is on a line, and no line if the note is
 on a space.
 
-The Style/Section editor has been changed to allow greater flexiblity.
+The Style/Section editor has been changed to allow greater flexibility.
 
 Sections may be added and removed on the staff by using a shift-click.
 
@@ -225,15 +226,14 @@ The roadmap analysis algorithm has been changed to use harmonic tempo.
 Now the Improv button will start improvisation over the selection and loop
 continuously, until the button is toggled off.
 
-There is a **preliminary** facility for audio input, however it requires 
-co-installation of SuperCollider with the Tartini plug-in. Audio is converted
+There is a **preliminary** facility for audio input, however, it requires co-installation of SuperCollider with the Tartini plug-in. Audio is converted
 to MIDI, which Impro-Visor can input in real-time.
 
 ===============================================================================
 
 Release notes for Impro-Visor 5.16 
 
-Improves MIDI recording, allowing resolution to be set. 
+Improves MIDI recording, allowing the resolution to be set. 
 
 MIDI recording can now be done in conjunction with improvisation.
 
@@ -241,7 +241,7 @@ Memory leakage during recording is greatly reduced.
 
 Re-organizes grammars for trading, in the form trade-4-A-chord, etc.
 Here 4 is the number of bars traded, A means the computer goes first,
-B means the user goes first. 'chord' means that tones are constrainted to
+B means the user goes first. 'chord' means that tones are constrained to
 chord tones and approach tones. 'color' means that color tones and
 scale tones are also used.
 
@@ -328,8 +328,7 @@ Release notes for Impro-Visor 5.10
 
 -------------------------------------------------------------------------------
 The Style Editor workings have been greatly improved.  Looping now works without
-having to set an inter-loop delay.  Copying and pasting of large groups of 
-cells is silent, as is creation of a pianoroll.
+having to set an inter-loop delay.  Copying and pasting of large groups of cells is silent, as is the creation of a pianoroll.
 
 -------------------------------------------------------------------------------
 The shortcut for creating a pianoroll for a column is now control-shift-click,
@@ -337,17 +336,15 @@ rather than shift-click as before.  (Shift-click is used to extend a multi-cell
 selection.)
 
 -------------------------------------------------------------------------------
-A bug was fixed in style rendering for playback.  It only arose in certain 
-styles, such as una-mas and senor-blues.
+A bug was fixed in style rendering for playback.  It only arose in certain styles, such as una-mas and senor-blues.
 
 -------------------------------------------------------------------------------
 A bug was fixed wherein MIDI input entered during count-in would cause
 the program to lock up.
 
 -------------------------------------------------------------------------------
-There is a remaining problem with MIDI input.  If used for a long time, 
-memory will fill up and the program will start slowing down and eventually
-need to be restarted.  Usually this won't happen until after a couple of
+There is a remaining problem with MIDI input.  If used for a long time, the memory will fill up and the program will start slowing down and eventually
+need to be restarted.  Usually, this won't happen until after a couple of
 choruses have been entered. The problem is being worked.
 
 ===============================================================================
@@ -358,8 +355,7 @@ Release notes for Impro-Visor 5.09 (pre-release for 5.10)
 Windows users: You may need to set your MIDI settings (identified by the
 black circular icon) in Impro-Visor the first time you use this release. Use
 
-    Microsoft GS Wavetable SW Synth  
-if not using other MIDI devices. Use
+    Microsoft GS Wavetable SW Synth if not using other MIDI devices. Use
 
     Microsoft MIDI Mapper
 
@@ -374,8 +370,7 @@ Impro-Visor should remember your setting the next time you launch.
 -------------------------------------------------------------------------------
 Added a new "push" element to style specifications, so that a chord can be
 struck before it appears in the leadsheet. The swing style is the only one
-currently using this feature. The former swing style has been renamed 
-swing-square-comp.
+currently using this feature. The former swing style has been renamed swing-square-comp.
 
 -------------------------------------------------------------------------------
 The Section and Style Settings have been reworked. Now a style for any section
@@ -420,13 +415,13 @@ that clicking a brick will immediately play that brick.
 
 -------------------------------------------------------------------------------
 The number of measures per line for roadmaps is now saved with the leadsheet.
-The default is 8. Currently this number can only be set by starting with a
+The default is 8. Currently, this number can only be set by starting with a
 roadmap and creating a leadsheet, or by editing the text of the leadsheet
 using the textual editor (or an external editor).
 
 -------------------------------------------------------------------------------
 The small status indicator in the tool bar has been replaced with text
-having green background in the uppermost menu-bar. Some improvements have
+having a green background in the uppermost menu-bar. Some improvements have
 been made in the information conveyed by the status indicator.
 
 -------------------------------------------------------------------------------
@@ -434,12 +429,11 @@ The button for toggling note beaming has been replaced with a checkbox in the
 View Menu.
 
 -------------------------------------------------------------------------------
-A Recur button and Lead Beats spinner have been added next the Generate button.
+A Recur button and Lead Beats spinner have been added next to the Generate button.
 We are gradually moving toward the ability to have Impro-Visor generate
-choruses indefinitely. Currently this works by generating the next chorus 
-just before the current chorus ends. The default setting is 1.05 beats before.
+choruses indefinitely. Currently, this works by generating the next chorus just before the current chorus ends. The default setting is 1.05 beats before.
 This setting is touchy, in that if it is not just right, the next chorus will
-start too early or too late. The amount of beats required will depend on the
+start too early or too late. The number of beats required will depend on the
 tempo and the complexity of the generating grammar.
 
 -------------------------------------------------------------------------------
@@ -451,20 +445,19 @@ A few new grammars have been added, including some for trading twos and eights,
 with either the computer first ("My") or the player first ("Your"). I also
 added a "Woody Shaw" grammar and a "Wes Montgomery" grammar derived from one
 each of their respective solos. Also, there is a Chord+Approach grammar that
-yields more "inside" melodies, as it does not introduce color tones 
-intentionally.
+yields more "inside" melodies, as it does not introduce color tones intentionally.
 
 -------------------------------------------------------------------------------
-Impro-Visor will now remember the last grammar used, and re-open with that
+Impro-Visor will now remember the last grammar used and re-open with that
 grammar.
 
 -------------------------------------------------------------------------------
-Impro-Visor will now remember the last style edited, and re-open the style
+Impro-Visor will now remember the last style edited and re-open the style
 editor with that style.
 
 -------------------------------------------------------------------------------
 Fixed a bug in interpreting the textual leadsheet notation, wherein multiple
-dots on a note were wrongly interpreted. For example c2.. is now equivalent to
+dots on a note were wrongly interpreted. For example, c2.. is now equivalent to
 c2+4+8
 
 -------------------------------------------------------------------------------
@@ -477,8 +470,7 @@ as pitch range, were not being set unless the lick generator control panel
 is opened.
 
 -------------------------------------------------------------------------------
-The recovery from a bad leadsheet file is somewhat improved. It is possible 
-to escape the endless cycle caused by restarting with a bad leadsheet.
+The recovery from a bad leadsheet file is somewhat improved. It is possible to escape the endless cycle caused by restarting with a bad leadsheet.
 
 -------------------------------------------------------------------------------
 The number of bars per line was increased from 15 to 64.
